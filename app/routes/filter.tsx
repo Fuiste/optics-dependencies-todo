@@ -1,1 +1,1 @@
-export { default, meta } from "./home";
+export { clientAction, clientLoader, default, meta } from "./home";

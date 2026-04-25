@@ -11,7 +11,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@fuiste/dependencies": "^0.1.0",
+    "@fuiste/dependencies": "^0.1.1",
     "@fuiste/optics": "^2.0.0",
     "@react-router/node": "^7.14.2",
     "isbot": "^5.1.31",

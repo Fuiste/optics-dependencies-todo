@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@fuiste/dependencies':
-        specifier: ^0.1.0
-        version: 0.1.0
+        specifier: ^0.1.1
+        version: 0.1.1
       '@fuiste/optics':
         specifier: ^2.0.0
         version: 2.0.0
@@ -339,8 +339,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fuiste/dependencies@0.1.0':
-    resolution: {integrity: sha512-0qE5zk/5wuJNcW2+edOAtwqmv62eQ9NiRR5trd/rDvTy7VP1Gqpdq9M1DgCPHGGq8l+x16CAPylPMykTXMD0bw==}
+  '@fuiste/dependencies@0.1.1':
+    resolution: {integrity: sha512-NWHRTMDzZlM4HaHzhWe+6algqgBOwhYiKBOE5bLsYqewu98iRoPUeVKWCcj2ZWIKElwEQmEHwJmlKSjlCtsSkQ==}
     engines: {node: '>=20.19.0'}
 
   '@fuiste/optics@2.0.0':
@@ -1221,7 +1221,7 @@ snapshots:
   '@esbuild/win32-x64@0.27.7':
     optional: true
 
-  '@fuiste/dependencies@0.1.0': {}
+  '@fuiste/dependencies@0.1.1': {}
 
   '@fuiste/optics@2.0.0': {}
 

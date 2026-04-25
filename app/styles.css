@@ -3,8 +3,8 @@
   font-family:
     Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
-  background: #f8f7f3;
-  color: #171717;
+  background: #f6f4ee;
+  color: #191816;
 }
 
 * {
@@ -23,31 +23,289 @@ textarea {
   font: inherit;
 }
 
-.app-shell {
-  min-height: 100vh;
-  padding: 40px;
+button,
+.nav-list a {
+  border: 1px solid #191816;
+  background: #191816;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 800;
 }
 
-.hero,
-.error-panel {
-  max-width: 720px;
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid #c9c1b2;
+  border-radius: 6px;
+  background: #fffdf8;
+  color: #191816;
+  padding: 10px 12px;
+}
+
+label,
+fieldset {
+  display: grid;
+  gap: 8px;
+  color: #514d45;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+fieldset {
+  border: 1px solid #d8d1c3;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+legend {
+  padding: 0 6px;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 32px;
+}
+
+.app-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
 }
 
 .eyebrow {
-  margin: 0 0 12px;
-  color: #68645c;
+  margin: 0 0 10px;
+  color: #6f685d;
   font-size: 0.78rem;
-  font-weight: 800;
+  font-weight: 900;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
+h1,
+h2 {
+  margin: 0;
+  line-height: 1;
+}
+
 h1 {
-  margin: 0 0 16px;
-  font-size: clamp(2rem, 5vw, 4.8rem);
-  line-height: 0.95;
+  max-width: 760px;
+  font-size: clamp(2.4rem, 5vw, 5.4rem);
+}
+
+h2 {
+  font-size: 1.1rem;
 }
 
 p {
-  line-height: 1.6;
+  line-height: 1.55;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.metric {
+  border-top: 3px solid #191816;
+  background: #fffdf8;
+  padding: 16px;
+}
+
+.metric span {
+  display: block;
+  color: #6f685d;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.metric strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 2rem;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(240px, 300px) minmax(320px, 1fr) minmax(300px, 420px);
+  gap: 20px;
+  align-items: start;
+}
+
+.sidebar,
+.todo-panel,
+.detail-panel,
+.error-panel {
+  border: 1px solid #d8d1c3;
+  border-radius: 8px;
+  background: #fffdf8;
+}
+
+.sidebar,
+.todo-panel,
+.detail-panel {
+  padding: 16px;
+}
+
+.sidebar-section,
+.add-form,
+.detail-form {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.nav-list {
+  display: grid;
+  gap: 8px;
+}
+
+.nav-list a {
+  border-radius: 6px;
+  padding: 10px 12px;
+  text-decoration: none;
+}
+
+.nav-list a:not(.active) {
+  background: transparent;
+  color: #191816;
+}
+
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.check-row input {
+  width: auto;
+}
+
+.panel-header,
+.detail-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.todo-list {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-list li {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  gap: 12px;
+  border: 1px solid #e3dccf;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.todo-list li.done {
+  background: #f1eee7;
+}
+
+.toggle-form button,
+.ghost-button,
+.danger-button {
+  border-radius: 6px;
+  padding: 9px 12px;
+}
+
+.ghost-button {
+  background: transparent;
+  color: #191816;
+}
+
+.danger-button {
+  border-color: #a72d26;
+  background: #a72d26;
+}
+
+.todo-content {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.todo-content a {
+  color: #191816;
+  font-weight: 900;
+  text-decoration-thickness: 2px;
+}
+
+.todo-content span,
+.empty-detail p {
+  color: #6f685d;
+  font-size: 0.9rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tags span {
+  border-radius: 999px;
+  background: #dfe8df;
+  color: #233223;
+  padding: 3px 8px;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.detail-form {
+  margin-top: 0;
+}
+
+.empty-detail {
+  display: grid;
+  min-height: 280px;
+  align-content: center;
+  gap: 10px;
+}
+
+.error-panel {
+  max-width: 720px;
+  padding: 24px;
+}
+
+@media (max-width: 980px) {
+  .dashboard,
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .app-header,
+  .panel-header,
+  .detail-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 560px) {
+  .app-shell {
+    padding: 18px;
+  }
+
+  .todo-list li {
+    grid-template-columns: 1fr;
+  }
 }
