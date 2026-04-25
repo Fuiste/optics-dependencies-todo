@@ -31,6 +31,15 @@ export default function App() {
   return <Outlet />;
 }
 
+export function HydrateFallback() {
+  return (
+    <main className="app-shell">
+      <p className="eyebrow">Loading</p>
+      <h1>Warming up the tiny algebra machine.</h1>
+    </main>
+  );
+}
+
 export function ErrorBoundary({ error }: { error: unknown }) {
   const message = isRouteErrorResponse(error)
     ? `${error.status} ${error.statusText}`
