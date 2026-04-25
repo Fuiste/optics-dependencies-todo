@@ -199,8 +199,20 @@ export const makeTestGraph = (seed: AppState = initialState()) => {
       return state;
     },
   });
+  const liveInfrastructure = merge(
+    clockDependency,
+    idDependency,
+    repositoryDependency,
+  );
+  const testInfrastructure = merge(testClock, testIds, testRepository);
 
-  return override(appGraph, merge(testClock, testIds, testRepository));
+  return compose(
+    configDependency,
+    compose(
+      override(liveInfrastructure, testInfrastructure),
+      todoServiceDependency,
+    ),
+  );
 };
 
 export const getStats = todoStats.get;
